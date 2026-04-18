@@ -1,0 +1,118 @@
+{
+  "averageTimeToFirstTokenSeconds" : 16.34009301662445,
+  "averageTokensPerSecond" : 41.39080958300147,
+  "averageWarmDecodeTokensPerSecond" : 41.15776905905743,
+  "averageWarmEndToEndTokensPerSecond" : 29.47529442303144,
+  "averageWarmTTFTSeconds" : 0.3081580400466919,
+  "bestTokensPerSecond" : 41.62385010694552,
+  "coldStartTTFTSeconds" : 32.37202799320221,
+  "diagnostics" : {
+    "chunkTimings" : {
+      "decode:chunk1" : {
+        "artifact" : "chunk1",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.004199981689453125,
+        "maxDurationSeconds" : 0.017934083938598633,
+        "minDurationSeconds" : 0.003949999809265137,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.4434046745300293
+      },
+      "decode:chunk2" : {
+        "artifact" : "chunk2",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.003843069076538086,
+        "maxDurationSeconds" : 0.01647794246673584,
+        "minDurationSeconds" : 0.0037420988082885742,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.3770778179168701
+      },
+      "decode:chunk3" : {
+        "artifact" : "chunk3",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.0038399696350097656,
+        "maxDurationSeconds" : 0.019946932792663574,
+        "minDurationSeconds" : 0.003762960433959961,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.3670992851257324
+      },
+      "decode:chunk4" : {
+        "artifact" : "chunk4",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.011358022689819336,
+        "maxDurationSeconds" : 0.028696894645690918,
+        "minDurationSeconds" : 0.01090705394744873,
+        "stage" : "decode",
+        "totalDurationSeconds" : 1.057727575302124
+      }
+    },
+    "notes" : {
+      "runtime.contract.context_length" : "256",
+      "runtime.contract.decode_step_tokens" : "1",
+      "runtime.contract.kv_cache_mode" : "explicit_io",
+      "runtime.contract.prefill_sequence_length" : "none",
+      "runtime.contract.runtime_mode" : "chunked_text",
+      "runtime.contract.supports_dynamic_context" : "false",
+      "runtime.decode.mask_delta_hits" : "44",
+      "runtime.decode.mask_rebuilds" : "1"
+    },
+    "outputBackingStats" : {
+      "K_out" : {
+        "fallbacks" : 0,
+        "featureName" : "K_out",
+        "hits" : 360,
+        "requests" : 360
+      },
+      "V_out" : {
+        "fallbacks" : 0,
+        "featureName" : "V_out",
+        "hits" : 360,
+        "requests" : 360
+      },
+      "hidden_states_out" : {
+        "fallbacks" : 0,
+        "featureName" : "hidden_states_out",
+        "hits" : 360,
+        "requests" : 360
+      }
+    }
+  },
+  "maxTokens" : 32,
+  "modelName" : "bonsai-1.7b-mlx-1bit",
+  "prompt" : "Hello",
+  "rounds" : 2,
+  "runtimeMode" : "chunked_text",
+  "snapshots" : [
+    {
+      "endToEndTokensPerSecond" : 0.9655766493197211,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "promptTokens" : 13,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "cold",
+      "timeToFirstTokenSeconds" : 32.37202799320221,
+      "timestamp" : "2026-04-16T22:13:01Z",
+      "tokensPerSecond" : 41.62385010694552,
+      "totalDurationSeconds" : 33.14081799983978
+    },
+    {
+      "endToEndTokensPerSecond" : 29.47529442303144,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "promptTokens" : 13,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "warm",
+      "timeToFirstTokenSeconds" : 0.3081580400466919,
+      "timestamp" : "2026-04-16T22:13:02Z",
+      "tokensPerSecond" : 41.15776905905743,
+      "totalDurationSeconds" : 1.0856549739837646
+    }
+  ],
+  "timestamp" : "2026-04-16T22:13:02Z",
+  "totalGeneratedTokens" : 64,
+  "worstTimeToFirstTokenSeconds" : 32.37202799320221,
+  "worstTokensPerSecond" : 41.15776905905743
+}

@@ -1,0 +1,339 @@
+{
+  "averageTimeToFirstTokenSeconds" : 83.27406692504883,
+  "averageTokensPerSecond" : 7.334872833820511,
+  "bestTokensPerSecond" : 7.334872833820511,
+  "coldStartTTFTSeconds" : 83.27406692504883,
+  "diagnostics" : {
+    "chunkTimings" : {
+      "decode:chunk1" : {
+        "artifact" : "chunk1",
+        "calls" : 3,
+        "lastDurationSeconds" : 0.011974930763244629,
+        "maxDurationSeconds" : 0.029867053031921387,
+        "minDurationSeconds" : 0.011974930763244629,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.05783200263977051
+      },
+      "decode:chunk2" : {
+        "artifact" : "chunk2",
+        "calls" : 3,
+        "lastDurationSeconds" : 0.021942973136901855,
+        "maxDurationSeconds" : 0.11240899562835693,
+        "minDurationSeconds" : 0.021942973136901855,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.15738892555236816
+      },
+      "decode:chunk3" : {
+        "artifact" : "chunk3",
+        "calls" : 3,
+        "lastDurationSeconds" : 0.014829039573669434,
+        "maxDurationSeconds" : 0.04335308074951172,
+        "minDurationSeconds" : 0.014829039573669434,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.07555210590362549
+      },
+      "decode:chunk4" : {
+        "artifact" : "chunk4",
+        "calls" : 3,
+        "lastDurationSeconds" : 0.011039972305297852,
+        "maxDurationSeconds" : 0.22661197185516357,
+        "minDurationSeconds" : 0.010967016220092773,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.2486189603805542
+      },
+      "prefill:prefill_chunk1" : {
+        "artifact" : "prefill_chunk1",
+        "calls" : 1,
+        "lastDurationSeconds" : 0.057820916175842285,
+        "maxDurationSeconds" : 0.057820916175842285,
+        "minDurationSeconds" : 0.057820916175842285,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.057820916175842285
+      },
+      "prefill:prefill_chunk2" : {
+        "artifact" : "prefill_chunk2",
+        "calls" : 1,
+        "lastDurationSeconds" : 0.06893801689147949,
+        "maxDurationSeconds" : 0.06893801689147949,
+        "minDurationSeconds" : 0.06893801689147949,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.06893801689147949
+      },
+      "prefill:prefill_chunk3" : {
+        "artifact" : "prefill_chunk3",
+        "calls" : 1,
+        "lastDurationSeconds" : 0.09520506858825684,
+        "maxDurationSeconds" : 0.09520506858825684,
+        "minDurationSeconds" : 0.09520506858825684,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.09520506858825684
+      },
+      "prefill:prefill_chunk4" : {
+        "artifact" : "prefill_chunk4",
+        "calls" : 1,
+        "lastDurationSeconds" : 0.10092008113861084,
+        "maxDurationSeconds" : 0.10092008113861084,
+        "minDurationSeconds" : 0.10092008113861084,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.10092008113861084
+      }
+    },
+    "notes" : {
+      "runtime.contract.context_length" : "2048",
+      "runtime.contract.decode_step_tokens" : "1",
+      "runtime.contract.kv_cache_mode" : "explicit_io",
+      "runtime.contract.prefill_sequence_length" : "512",
+      "runtime.contract.runtime_mode" : "chunked_swa",
+      "runtime.contract.sliding_window" : "512",
+      "runtime.contract.supports_dynamic_context" : "false",
+      "runtime.decode.chunk4_prefix_delta_hits" : "2",
+      "runtime.decode.chunk4_prefix_rebuilds" : "1",
+      "runtime.decode.chunk4_prefix_skips" : "0",
+      "runtime.decode.mask_delta_hits" : "2",
+      "runtime.decode.mask_rebuilds" : "1",
+      "runtime.prompt.ingestion_path" : "prefill",
+      "runtime.prompt.prefill_eligible" : "true",
+      "runtime.prompt.prefill_skipped_reason" : "none",
+      "runtime.prompt.prefill_used" : "true",
+      "runtime.prompt.token_count" : "11",
+      "runtime.prompt.used_token_by_token_prompt_ingestion" : "false",
+      "runtime.speculative.acceptance_rate" : "n\/a",
+      "runtime.speculative.accepted_draft_tokens" : "0",
+      "runtime.speculative.drafted_tokens" : "0",
+      "runtime.speculative.loaded" : "false",
+      "runtime.speculative.orchestration_state" : "unavailable",
+      "runtime.speculative.rounds" : "0",
+      "runtime.speculative.used" : "false",
+      "runtime.turbo_quant.profile.head_dimension" : "512",
+      "runtime.turbo_quant.profile.key_average_norm" : "1.870169",
+      "runtime.turbo_quant.profile.key_average_outlier_ratio" : "0.081771",
+      "runtime.turbo_quant.profile.key_max_outlier_ratio" : "0.164062",
+      "runtime.turbo_quant.profile.key_outlier_threshold_multiplier" : "3.000",
+      "runtime.turbo_quant.profile.kv_norm_ratio" : "0.107944",
+      "runtime.turbo_quant.profile.profiled_head_count" : "15",
+      "runtime.turbo_quant.profile.sample_token_count" : "11",
+      "runtime.turbo_quant.profile.value_average_norm" : "17.325358"
+    },
+    "outputBackingStats" : {
+      "K_full_out" : {
+        "fallbacks" : 0,
+        "featureName" : "K_full_out",
+        "hits" : 6,
+        "requests" : 6
+      },
+      "K_sliding_out" : {
+        "fallbacks" : 0,
+        "featureName" : "K_sliding_out",
+        "hits" : 6,
+        "requests" : 6
+      },
+      "V_full_out" : {
+        "fallbacks" : 0,
+        "featureName" : "V_full_out",
+        "hits" : 6,
+        "requests" : 6
+      },
+      "V_sliding_out" : {
+        "fallbacks" : 0,
+        "featureName" : "V_sliding_out",
+        "hits" : 6,
+        "requests" : 6
+      },
+      "hidden_states_out" : {
+        "fallbacks" : 0,
+        "featureName" : "hidden_states_out",
+        "hits" : 12,
+        "requests" : 12
+      },
+      "kv13_k" : {
+        "fallbacks" : 0,
+        "featureName" : "kv13_k",
+        "hits" : 4,
+        "requests" : 4
+      },
+      "kv13_v" : {
+        "fallbacks" : 0,
+        "featureName" : "kv13_v",
+        "hits" : 4,
+        "requests" : 4
+      },
+      "kv14_k" : {
+        "fallbacks" : 0,
+        "featureName" : "kv14_k",
+        "hits" : 4,
+        "requests" : 4
+      },
+      "kv14_v" : {
+        "fallbacks" : 0,
+        "featureName" : "kv14_v",
+        "hits" : 4,
+        "requests" : 4
+      },
+      "per_layer_combined_out" : {
+        "fallbacks" : 0,
+        "featureName" : "per_layer_combined_out",
+        "hits" : 4,
+        "requests" : 4
+      }
+    }
+  },
+  "maxTokens" : 4,
+  "modelName" : "gemma4-e2b-swa-2k",
+  "placement" : {
+    "artifacts" : [
+      {
+        "counts" : {
+          "aneOps" : 1058,
+          "cpuOps" : 0,
+          "gpuOps" : 0,
+          "totalOps" : 2746,
+          "virtualOrConstexprOps" : 1688
+        },
+        "elapsedSeconds" : 8.007305026054382,
+        "label" : "chunk1",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/chunk1.mlmodelc\/"
+      },
+      {
+        "counts" : {
+          "aneOps" : 914,
+          "cpuOps" : 0,
+          "gpuOps" : 0,
+          "totalOps" : 2355,
+          "virtualOrConstexprOps" : 1441
+        },
+        "elapsedSeconds" : 7.78469705581665,
+        "label" : "chunk2",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/chunk2.mlmodelc\/"
+      },
+      {
+        "counts" : {
+          "aneOps" : 824,
+          "cpuOps" : 0,
+          "gpuOps" : 0,
+          "totalOps" : 2131,
+          "virtualOrConstexprOps" : 1307
+        },
+        "elapsedSeconds" : 11.242390990257263,
+        "label" : "chunk3",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/chunk3.mlmodelc\/"
+      },
+      {
+        "counts" : {
+          "aneOps" : 832,
+          "cpuOps" : 8,
+          "gpuOps" : 0,
+          "totalOps" : 2173,
+          "virtualOrConstexprOps" : 1333
+        },
+        "elapsedSeconds" : 20.66948103904724,
+        "label" : "chunk4",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/chunk4.mlmodelc\/"
+      },
+      {
+        "counts" : {
+          "aneOps" : 1163,
+          "cpuOps" : 0,
+          "gpuOps" : 0,
+          "totalOps" : 2957,
+          "virtualOrConstexprOps" : 1794
+        },
+        "elapsedSeconds" : 12.563188076019287,
+        "label" : "prefill_chunk1",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/prefill_chunk1.mlmodelc\/"
+      },
+      {
+        "counts" : {
+          "aneOps" : 825,
+          "cpuOps" : 0,
+          "gpuOps" : 0,
+          "totalOps" : 2077,
+          "virtualOrConstexprOps" : 1252
+        },
+        "elapsedSeconds" : 8.745025992393494,
+        "label" : "prefill_chunk2",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/prefill_chunk2.mlmodelc\/"
+      },
+      {
+        "counts" : {
+          "aneOps" : 0,
+          "cpuOps" : 0,
+          "gpuOps" : 0,
+          "totalOps" : 2150,
+          "virtualOrConstexprOps" : 2150
+        },
+        "elapsedSeconds" : 0.20756101608276367,
+        "label" : "prefill_chunk3",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/prefill_chunk3.mlmodelc\/"
+      },
+      {
+        "counts" : {
+          "aneOps" : 844,
+          "cpuOps" : 8,
+          "gpuOps" : 0,
+          "totalOps" : 2196,
+          "virtualOrConstexprOps" : 1344
+        },
+        "elapsedSeconds" : 29.36891996860504,
+        "label" : "prefill_chunk4",
+        "timedOut" : false,
+        "url" : "file:\/\/\/Users\/chriskarani\/Downloads\/CoreML-LLM-main\/models\/gemma4-e2b\/prefill_chunk4.mlmodelc\/"
+      }
+    ],
+    "modelName" : "gemma4-e2b-swa-2k",
+    "runtimeMode" : "chunked_swa",
+    "totals" : {
+      "aneOps" : 6460,
+      "cpuOps" : 16,
+      "gpuOps" : 0,
+      "totalOps" : 18785,
+      "virtualOrConstexprOps" : 12309
+    }
+  },
+  "prompt" : "Hello.",
+  "rounds" : 1,
+  "runtimeMode" : "chunked_swa",
+  "snapshots" : [
+    {
+      "endToEndTokensPerSecond" : 0.047721645187215576,
+      "generatedTokens" : 4,
+      "modelName" : "gemma4-e2b-swa-2k",
+      "promptSHA256" : "2d8bd7d9bb5f85ba643f0110d50cb506a1fe439e769a22503193ea6046bb87f7",
+      "promptTokens" : 11,
+      "requestedMaxTokens" : 4,
+      "runtimeMode" : "chunked_swa",
+      "startPhase" : "cold",
+      "timeToFirstTokenSeconds" : 83.27406692504883,
+      "timestamp" : "2026-04-17T01:19:48Z",
+      "tokensPerSecond" : 7.334872833820511,
+      "totalDurationSeconds" : 83.81940698623657
+    }
+  ],
+  "timestamp" : "2026-04-17T01:19:48Z",
+  "totalGeneratedTokens" : 4,
+  "turboQuantProfile" : {
+    "averageKeyNorm" : 1.870169,
+    "averageKeyOutlierRatio" : 0.081771,
+    "averageValueNorm" : 17.325358,
+    "headDimension" : 512,
+    "keyValueNormRatio" : 0.107944,
+    "maxKeyOutlierRatio" : 0.164062,
+    "outlierThresholdMultiplier" : 3,
+    "profiledHeadCount" : 15,
+    "recommendation" : {
+      "keyBits" : 3,
+      "keyMode" : "uniform",
+      "reason" : "K\/V norm ratio < 10x; recommend uniform 3-bit keys and values.",
+      "valueBits" : 3
+    },
+    "sampleTokenCount" : 11
+  },
+  "worstTimeToFirstTokenSeconds" : 83.27406692504883,
+  "worstTokensPerSecond" : 7.334872833820511
+}

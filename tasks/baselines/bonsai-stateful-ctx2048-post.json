@@ -1,0 +1,106 @@
+{
+  "averageTimeToFirstTokenSeconds" : 0.7549695372581482,
+  "averageTokensPerSecond" : 19.373788207260148,
+  "averageWarmDecodeTokensPerSecond" : 19.544526766385438,
+  "averageWarmEndToEndTokensPerSecond" : 13.889865432018658,
+  "averageWarmTTFTSeconds" : 0.6665509939193726,
+  "bestTokensPerSecond" : 19.544526766385438,
+  "coldStartTTFTSeconds" : 0.8433880805969238,
+  "diagnostics" : {
+    "chunkTimings" : {
+      "decode:chunk1" : {
+        "artifact" : "chunk1",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.011662006378173828,
+        "maxDurationSeconds" : 0.014642000198364258,
+        "minDurationSeconds" : 0.010807991027832031,
+        "stage" : "decode",
+        "totalDurationSeconds" : 1.035703420639038
+      },
+      "decode:chunk2" : {
+        "artifact" : "chunk2",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.012142062187194824,
+        "maxDurationSeconds" : 0.0142439603805542,
+        "minDurationSeconds" : 0.010800957679748535,
+        "stage" : "decode",
+        "totalDurationSeconds" : 1.0172141790390015
+      },
+      "decode:chunk3" : {
+        "artifact" : "chunk3",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.011071085929870605,
+        "maxDurationSeconds" : 0.018294930458068848,
+        "minDurationSeconds" : 0.01079094409942627,
+        "stage" : "decode",
+        "totalDurationSeconds" : 1.0560046434402466
+      },
+      "decode:chunk4" : {
+        "artifact" : "chunk4",
+        "calls" : 90,
+        "lastDurationSeconds" : 0.016206026077270508,
+        "maxDurationSeconds" : 0.022645950317382812,
+        "minDurationSeconds" : 0.015964031219482422,
+        "stage" : "decode",
+        "totalDurationSeconds" : 1.5101737976074219
+      }
+    },
+    "notes" : {
+      "runtime.contract.context_length" : "2048",
+      "runtime.contract.decode_step_tokens" : "1",
+      "runtime.contract.kv_cache_mode" : "stateful",
+      "runtime.contract.prefill_sequence_length" : "none",
+      "runtime.contract.runtime_mode" : "chunked_text",
+      "runtime.contract.supports_dynamic_context" : "false",
+      "runtime.decode.mask_delta_hits" : "44",
+      "runtime.decode.mask_rebuilds" : "1"
+    },
+    "outputBackingStats" : {
+      "hidden_states_out" : {
+        "fallbacks" : 360,
+        "featureName" : "hidden_states_out",
+        "hits" : 0,
+        "requests" : 360
+      }
+    }
+  },
+  "maxTokens" : 32,
+  "modelName" : "bonsai-1.7b-mlx-1bit",
+  "prompt" : "Hello",
+  "rounds" : 2,
+  "runtimeMode" : "chunked_text",
+  "snapshots" : [
+    {
+      "endToEndTokensPerSecond" : 12.750070403485951,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "promptTokens" : 13,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "cold",
+      "timeToFirstTokenSeconds" : 0.8433880805969238,
+      "timestamp" : "2026-04-16T22:18:57Z",
+      "tokensPerSecond" : 19.203049648134858,
+      "totalDurationSeconds" : 2.509790062904358
+    },
+    {
+      "endToEndTokensPerSecond" : 13.889865432018658,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "promptTokens" : 13,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "warm",
+      "timeToFirstTokenSeconds" : 0.6665509939193726,
+      "timestamp" : "2026-04-16T22:18:59Z",
+      "tokensPerSecond" : 19.544526766385438,
+      "totalDurationSeconds" : 2.303838014602661
+    }
+  ],
+  "timestamp" : "2026-04-16T22:18:59Z",
+  "totalGeneratedTokens" : 64,
+  "worstTimeToFirstTokenSeconds" : 0.8433880805969238,
+  "worstTokensPerSecond" : 19.203049648134858
+}

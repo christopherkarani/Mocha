@@ -1,0 +1,202 @@
+{
+  "averageTimeToFirstTokenSeconds" : 0.37771350145339966,
+  "averageTokensPerSecond" : 9.663959365586747,
+  "averageWarmDecodeTokensPerSecond" : 9.750710674437387,
+  "averageWarmEndToEndTokensPerSecond" : 9.158963559270884,
+  "averageWarmTTFTSeconds" : 0.21203303337097168,
+  "bestTokensPerSecond" : 9.750710674437387,
+  "coldStartTTFTSeconds" : 0.5433939695358276,
+  "diagnostics" : {
+    "chunkTimings" : {
+      "decode:chunk1" : {
+        "artifact" : "chunk1",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.014222025871276855,
+        "maxDurationSeconds" : 0.02399897575378418,
+        "minDurationSeconds" : 0.014084100723266602,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.94879150390625
+      },
+      "decode:chunk2" : {
+        "artifact" : "chunk2",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.014322996139526367,
+        "maxDurationSeconds" : 0.023252010345458984,
+        "minDurationSeconds" : 0.014087080955505371,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.9438068866729736
+      },
+      "decode:chunk3" : {
+        "artifact" : "chunk3",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.014602899551391602,
+        "maxDurationSeconds" : 0.02296304702758789,
+        "minDurationSeconds" : 0.014160990715026855,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.9461262226104736
+      },
+      "decode:chunk4" : {
+        "artifact" : "chunk4",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.03574204444885254,
+        "maxDurationSeconds" : 0.07604598999023438,
+        "minDurationSeconds" : 0.03574204444885254,
+        "stage" : "decode",
+        "totalDurationSeconds" : 2.3854063749313354
+      },
+      "prefill:prefill_chunk1" : {
+        "artifact" : "prefill_chunk1",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.048301100730895996,
+        "maxDurationSeconds" : 0.05051004886627197,
+        "minDurationSeconds" : 0.048301100730895996,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.09881114959716797
+      },
+      "prefill:prefill_chunk2" : {
+        "artifact" : "prefill_chunk2",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.04925203323364258,
+        "maxDurationSeconds" : 0.05114400386810303,
+        "minDurationSeconds" : 0.04925203323364258,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.1003960371017456
+      },
+      "prefill:prefill_chunk3" : {
+        "artifact" : "prefill_chunk3",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.0493389368057251,
+        "maxDurationSeconds" : 0.05083799362182617,
+        "minDurationSeconds" : 0.0493389368057251,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.10017693042755127
+      },
+      "prefill:prefill_chunk4" : {
+        "artifact" : "prefill_chunk4",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.06374907493591309,
+        "maxDurationSeconds" : 0.07356691360473633,
+        "minDurationSeconds" : 0.06374907493591309,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.13731598854064941
+      }
+    },
+    "notes" : {
+      "runtime.contract.context_length" : "2048",
+      "runtime.contract.decode_step_tokens" : "1",
+      "runtime.contract.kv_cache_mode" : "explicit_io",
+      "runtime.contract.prefill_sequence_length" : "512",
+      "runtime.contract.runtime_mode" : "chunked_text",
+      "runtime.contract.supports_dynamic_context" : "false",
+      "runtime.decode.mask_delta_hits" : "31",
+      "runtime.decode.mask_rebuilds" : "1",
+      "runtime.turbo_quant.compression_ratio" : "3.017",
+      "runtime.turbo_quant.enabled" : "true",
+      "runtime.turbo_quant.key_bits" : "3",
+      "runtime.turbo_quant.key_effective_avg_bits" : "5.304",
+      "runtime.turbo_quant.key_mask_bytes" : "0",
+      "runtime.turbo_quant.key_max_outlier_ratio" : "none",
+      "runtime.turbo_quant.key_norm_bytes" : "1703936",
+      "runtime.turbo_quant.key_outlier_bits" : "none",
+      "runtime.turbo_quant.key_outlier_threshold" : "none",
+      "runtime.turbo_quant.key_packed_bytes" : "20447232",
+      "runtime.turbo_quant.key_raw_fallback_bytes" : "16777216",
+      "runtime.turbo_quant.key_total_bytes" : "38928384",
+      "runtime.turbo_quant.outlier_mask.fallback_heads" : "0",
+      "runtime.turbo_quant.outlier_mask.frozen" : "true",
+      "runtime.turbo_quant.profile.head_dimension" : "128",
+      "runtime.turbo_quant.profile.key_average_norm" : "33.035840",
+      "runtime.turbo_quant.profile.key_average_outlier_ratio" : "0.000000",
+      "runtime.turbo_quant.profile.key_max_outlier_ratio" : "0.000000",
+      "runtime.turbo_quant.profile.key_outlier_threshold_multiplier" : "0.000",
+      "runtime.turbo_quant.profile.kv_norm_ratio" : "0.346219",
+      "runtime.turbo_quant.profile.profiled_head_count" : "224",
+      "runtime.turbo_quant.profile.sample_token_count" : "13",
+      "runtime.turbo_quant.profile.value_average_norm" : "95.418993",
+      "runtime.turbo_quant.scratch_bytes" : "58720256",
+      "runtime.turbo_quant.value_bits" : "3",
+      "runtime.turbo_quant.value_effective_avg_bits" : "5.304",
+      "runtime.turbo_quant.value_mask_bytes" : "0",
+      "runtime.turbo_quant.value_norm_bytes" : "1703936",
+      "runtime.turbo_quant.value_packed_bytes" : "20447232",
+      "runtime.turbo_quant.value_raw_fallback_bytes" : "16777216",
+      "runtime.turbo_quant.value_total_bytes" : "38928384"
+    },
+    "outputBackingStats" : {
+      "K_out" : {
+        "fallbacks" : 0,
+        "featureName" : "K_out",
+        "hits" : 256,
+        "requests" : 256
+      },
+      "V_out" : {
+        "fallbacks" : 0,
+        "featureName" : "V_out",
+        "hits" : 256,
+        "requests" : 256
+      },
+      "hidden_states_out" : {
+        "fallbacks" : 0,
+        "featureName" : "hidden_states_out",
+        "hits" : 256,
+        "requests" : 256
+      }
+    }
+  },
+  "maxTokens" : 32,
+  "modelName" : "bonsai-1.7b-mlx-1bit",
+  "prompt" : "Hello",
+  "rounds" : 2,
+  "runtimeMode" : "chunked_text",
+  "snapshots" : [
+    {
+      "endToEndTokensPerSecond" : 8.237529141320328,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "promptTokens" : 13,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "cold",
+      "timeToFirstTokenSeconds" : 0.5433939695358276,
+      "timestamp" : "2026-04-16T22:44:42Z",
+      "tokensPerSecond" : 9.577208056736106,
+      "totalDurationSeconds" : 3.884660005569458
+    },
+    {
+      "endToEndTokensPerSecond" : 9.158963559270884,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969",
+      "promptTokens" : 13,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "warm",
+      "timeToFirstTokenSeconds" : 0.21203303337097168,
+      "timestamp" : "2026-04-16T22:44:45Z",
+      "tokensPerSecond" : 9.750710674437387,
+      "totalDurationSeconds" : 3.4938451051712036
+    }
+  ],
+  "timestamp" : "2026-04-16T22:44:45Z",
+  "totalGeneratedTokens" : 64,
+  "turboQuantProfile" : {
+    "averageKeyNorm" : 33.03584,
+    "averageKeyOutlierRatio" : 0,
+    "averageValueNorm" : 95.418993,
+    "headDimension" : 128,
+    "keyValueNormRatio" : 0.346219,
+    "maxKeyOutlierRatio" : 0,
+    "outlierThresholdMultiplier" : 0,
+    "profiledHeadCount" : 224,
+    "recommendation" : {
+      "keyBits" : 3,
+      "keyMode" : "uniform",
+      "reason" : "K\/V norm ratio < 10x; recommend uniform 3-bit keys and values.",
+      "valueBits" : 3
+    },
+    "sampleTokenCount" : 13
+  },
+  "worstTimeToFirstTokenSeconds" : 0.5433939695358276,
+  "worstTokensPerSecond" : 9.577208056736106
+}

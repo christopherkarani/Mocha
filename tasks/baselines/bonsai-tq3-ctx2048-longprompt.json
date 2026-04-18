@@ -1,0 +1,202 @@
+{
+  "averageTimeToFirstTokenSeconds" : 0.8288140296936035,
+  "averageTokensPerSecond" : 2.1392915110051076,
+  "averageWarmDecodeTokensPerSecond" : 2.1280874587401577,
+  "averageWarmEndToEndTokensPerSecond" : 2.0352826357056046,
+  "averageWarmTTFTSeconds" : 0.6856560707092285,
+  "bestTokensPerSecond" : 2.150495563270058,
+  "coldStartTTFTSeconds" : 0.9719719886779785,
+  "diagnostics" : {
+    "chunkTimings" : {
+      "decode:chunk1" : {
+        "artifact" : "chunk1",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.01524496078491211,
+        "maxDurationSeconds" : 0.02934706211090088,
+        "minDurationSeconds" : 0.014137029647827148,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.9911366701126099
+      },
+      "decode:chunk2" : {
+        "artifact" : "chunk2",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.01453399658203125,
+        "maxDurationSeconds" : 0.026159048080444336,
+        "minDurationSeconds" : 0.014279961585998535,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.9839271306991577
+      },
+      "decode:chunk3" : {
+        "artifact" : "chunk3",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.014677047729492188,
+        "maxDurationSeconds" : 0.023988962173461914,
+        "minDurationSeconds" : 0.014232993125915527,
+        "stage" : "decode",
+        "totalDurationSeconds" : 0.9762814044952393
+      },
+      "decode:chunk4" : {
+        "artifact" : "chunk4",
+        "calls" : 64,
+        "lastDurationSeconds" : 0.03669703006744385,
+        "maxDurationSeconds" : 0.07737195491790771,
+        "minDurationSeconds" : 0.03596997261047363,
+        "stage" : "decode",
+        "totalDurationSeconds" : 2.4363662004470825
+      },
+      "prefill:prefill_chunk1" : {
+        "artifact" : "prefill_chunk1",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.15430009365081787,
+        "maxDurationSeconds" : 0.15430009365081787,
+        "minDurationSeconds" : 0.1528559923171997,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.3071560859680176
+      },
+      "prefill:prefill_chunk2" : {
+        "artifact" : "prefill_chunk2",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.16993308067321777,
+        "maxDurationSeconds" : 0.16993308067321777,
+        "minDurationSeconds" : 0.1687910556793213,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.33872413635253906
+      },
+      "prefill:prefill_chunk3" : {
+        "artifact" : "prefill_chunk3",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.1724640130996704,
+        "maxDurationSeconds" : 0.1724640130996704,
+        "minDurationSeconds" : 0.1668909788131714,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.3393549919128418
+      },
+      "prefill:prefill_chunk4" : {
+        "artifact" : "prefill_chunk4",
+        "calls" : 2,
+        "lastDurationSeconds" : 0.18259692192077637,
+        "maxDurationSeconds" : 0.18259692192077637,
+        "minDurationSeconds" : 0.1735759973526001,
+        "stage" : "prefill",
+        "totalDurationSeconds" : 0.35617291927337646
+      }
+    },
+    "notes" : {
+      "runtime.contract.context_length" : "2048",
+      "runtime.contract.decode_step_tokens" : "1",
+      "runtime.contract.kv_cache_mode" : "explicit_io",
+      "runtime.contract.prefill_sequence_length" : "512",
+      "runtime.contract.runtime_mode" : "chunked_text",
+      "runtime.contract.supports_dynamic_context" : "false",
+      "runtime.decode.mask_delta_hits" : "31",
+      "runtime.decode.mask_rebuilds" : "1",
+      "runtime.turbo_quant.compression_ratio" : "3.017",
+      "runtime.turbo_quant.enabled" : "true",
+      "runtime.turbo_quant.key_bits" : "3",
+      "runtime.turbo_quant.key_effective_avg_bits" : "5.304",
+      "runtime.turbo_quant.key_mask_bytes" : "0",
+      "runtime.turbo_quant.key_max_outlier_ratio" : "none",
+      "runtime.turbo_quant.key_norm_bytes" : "1703936",
+      "runtime.turbo_quant.key_outlier_bits" : "none",
+      "runtime.turbo_quant.key_outlier_threshold" : "none",
+      "runtime.turbo_quant.key_packed_bytes" : "20447232",
+      "runtime.turbo_quant.key_raw_fallback_bytes" : "16777216",
+      "runtime.turbo_quant.key_total_bytes" : "38928384",
+      "runtime.turbo_quant.outlier_mask.fallback_heads" : "0",
+      "runtime.turbo_quant.outlier_mask.frozen" : "true",
+      "runtime.turbo_quant.profile.head_dimension" : "128",
+      "runtime.turbo_quant.profile.key_average_norm" : "34.811681",
+      "runtime.turbo_quant.profile.key_average_outlier_ratio" : "0.000000",
+      "runtime.turbo_quant.profile.key_max_outlier_ratio" : "0.000000",
+      "runtime.turbo_quant.profile.key_outlier_threshold_multiplier" : "0.000",
+      "runtime.turbo_quant.profile.kv_norm_ratio" : "0.314598",
+      "runtime.turbo_quant.profile.profiled_head_count" : "224",
+      "runtime.turbo_quant.profile.sample_token_count" : "512",
+      "runtime.turbo_quant.profile.value_average_norm" : "110.654506",
+      "runtime.turbo_quant.scratch_bytes" : "58720256",
+      "runtime.turbo_quant.value_bits" : "3",
+      "runtime.turbo_quant.value_effective_avg_bits" : "5.304",
+      "runtime.turbo_quant.value_mask_bytes" : "0",
+      "runtime.turbo_quant.value_norm_bytes" : "1703936",
+      "runtime.turbo_quant.value_packed_bytes" : "20447232",
+      "runtime.turbo_quant.value_raw_fallback_bytes" : "16777216",
+      "runtime.turbo_quant.value_total_bytes" : "38928384"
+    },
+    "outputBackingStats" : {
+      "K_out" : {
+        "fallbacks" : 0,
+        "featureName" : "K_out",
+        "hits" : 256,
+        "requests" : 256
+      },
+      "V_out" : {
+        "fallbacks" : 0,
+        "featureName" : "V_out",
+        "hits" : 256,
+        "requests" : 256
+      },
+      "hidden_states_out" : {
+        "fallbacks" : 0,
+        "featureName" : "hidden_states_out",
+        "hits" : 256,
+        "requests" : 256
+      }
+    }
+  },
+  "maxTokens" : 32,
+  "modelName" : "bonsai-1.7b-mlx-1bit",
+  "prompt" : "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+  "rounds" : 2,
+  "runtimeMode" : "chunked_text",
+  "snapshots" : [
+    {
+      "endToEndTokensPerSecond" : 2.018639219667077,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "6c1694fa9560902224e68746526cc1297f29a108a173ea289d8e96ccb8f0017f",
+      "promptTokens" : 512,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "cold",
+      "timeToFirstTokenSeconds" : 0.9719719886779785,
+      "timestamp" : "2026-04-16T22:45:47Z",
+      "tokensPerSecond" : 2.150495563270058,
+      "totalDurationSeconds" : 15.85226309299469
+    },
+    {
+      "endToEndTokensPerSecond" : 2.0352826357056046,
+      "generatedTokens" : 32,
+      "modelName" : "bonsai-1.7b-mlx-1bit",
+      "promptSHA256" : "6c1694fa9560902224e68746526cc1297f29a108a173ea289d8e96ccb8f0017f",
+      "promptTokens" : 512,
+      "requestedMaxTokens" : 32,
+      "runtimeMode" : "chunked_text",
+      "startPhase" : "warm",
+      "timeToFirstTokenSeconds" : 0.6856560707092285,
+      "timestamp" : "2026-04-16T22:46:03Z",
+      "tokensPerSecond" : 2.1280874587401577,
+      "totalDurationSeconds" : 15.722632050514221
+    }
+  ],
+  "timestamp" : "2026-04-16T22:46:03Z",
+  "totalGeneratedTokens" : 64,
+  "turboQuantProfile" : {
+    "averageKeyNorm" : 34.811681,
+    "averageKeyOutlierRatio" : 0,
+    "averageValueNorm" : 110.654506,
+    "headDimension" : 128,
+    "keyValueNormRatio" : 0.314598,
+    "maxKeyOutlierRatio" : 0,
+    "outlierThresholdMultiplier" : 0,
+    "profiledHeadCount" : 224,
+    "recommendation" : {
+      "keyBits" : 3,
+      "keyMode" : "uniform",
+      "reason" : "K\/V norm ratio < 10x; recommend uniform 3-bit keys and values.",
+      "valueBits" : 3
+    },
+    "sampleTokenCount" : 512
+  },
+  "worstTimeToFirstTokenSeconds" : 0.9719719886779785,
+  "worstTokensPerSecond" : 2.1280874587401577
+}
